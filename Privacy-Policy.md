@@ -1,5 +1,3 @@
-# This Privacy Policy outlines how Prism collects, uses, and protects your personal information when you use the Bot.
-
 ##  **1. Data Collection**
 
 a. The Bot may collect and store data, including Discord server and user IDs, as well as messages and content related to the functionalities it provides.
